@@ -152,7 +152,7 @@ python scheduler/main.py
 
 ---
 
-## ☁️ 배포 정보
+## ☁️ 배포 정보 (운영 당시)
 
 - **플랫폼**: Heroku Python Worker Dyno
 - **스토리지**: Elasticsearch (Bonsai Addon)
