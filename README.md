@@ -7,6 +7,8 @@
 [![Elasticsearch](https://img.shields.io/badge/Elasticsearch-7.x-orange?logo=elasticsearch)](https://www.elastic.co/elasticsearch/)
 [![Selenium](https://img.shields.io/badge/Selenium-WebDriver-43B02A?logo=selenium&logoColor=white)](https://www.selenium.dev/)
 
+> 📌 KNOCK 서비스는 종료되었으며, 코드는 공개해 두었습니다.
+
 ---
 
 ## 🔍 소개
