@@ -7,6 +7,8 @@
 [![Elasticsearch](https://img.shields.io/badge/Elasticsearch-7.x-orange?logo=elasticsearch)](https://www.elastic.co/elasticsearch/)
 [![Selenium](https://img.shields.io/badge/Selenium-WebDriver-43B02A?logo=selenium&logoColor=white)](https://www.selenium.dev/)
 
+> 📌 KNOCK 서비스는 종료되었으며, 코드는 공개해 두었습니다.
+
 ---
 
 ## 🔍 소개
@@ -150,7 +152,7 @@ python scheduler/main.py
 
 ---
 
-## ☁️ 배포 정보
+## ☁️ 배포 정보 (운영 당시)
 
 - **플랫폼**: Heroku Python Worker Dyno
 - **스토리지**: Elasticsearch (Bonsai Addon)
